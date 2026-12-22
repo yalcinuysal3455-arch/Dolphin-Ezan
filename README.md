@@ -1,6 +1,6 @@
-<p align="center"><img src="tanitim/logo.png" width="160" alt="Dolphin Ezan"></p>
-
 # Dolphin Ezan
+
+<p align="center"><img src="tanitim.png" alt="Dolphin Ezan ekranları"></p>
 
 Modern, sade ve reklamsız bir namaz vakti ve İslami rehber uygulaması (Android).
 
@@ -16,16 +16,6 @@ Modern, sade ve reklamsız bir namaz vakti ve İslami rehber uygulaması (Androi
 - **Kıble pusulası** — Manyetik sapma düzeltmeli, kıbleye dönünce titreşim.
 - **Zikirmatik** — 10 zikir, 33×3 tesbihat, hedef seçimi.
 - **Ayarlar** — 7 renk teması, değiştirilebilir ana sayfa resmi (kendi fotoğrafın da olabilir), konum, uyarı sesleri, sürüm ve uygulama içi güncelleme.
-
-## Ekranlar
-
-<p>
-<img src="tanitim/ana-sayfa.png" width="200">
-<img src="tanitim/imsakiye.png" width="200">
-<img src="tanitim/kuran.png" width="200">
-<img src="tanitim/namaz.png" width="200">
-<img src="tanitim/elifba.png" width="200">
-</p>
 
 ## Kurulum
 
