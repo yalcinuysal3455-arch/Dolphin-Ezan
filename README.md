@@ -1,2 +1,34 @@
-# Dolphin-Ezan
-Dolphin Ezan
+<p align="center"><img src="tanitim/logo.png" width="160" alt="Dolphin Ezan"></p>
+
+# Dolphin Ezan
+
+Modern, sade ve reklamsız bir namaz vakti ve İslami rehber uygulaması (Android).
+
+## Özellikler
+
+- **Namaz vakitleri** — Ülke / şehir / ilçe seçimi, Diyanet verisi. Her vakit için vakitte ve vakitten önce uyarı, ayrı ayrı açılıp kapanabilir, farklı sesler seçilebilir.
+- **Ramazan imsakiyesi** — Tüm ayın tablosu, geçen günler farklı renkte, Kadir Gecesi işaretli; sahur, iftar öncesi ve iftar uyarıları; 5 farklı tema.
+- **Elifba** — 29 harf, yazılış biçimleri, harekeler, med, okuma örnekleri ve küçük bir test; sesli dinleme.
+- **Namaz rehberi** — Resimli adım adım anlatım, beş vakit, Cuma, Bayram, Teravih ve diğer namazlar, abdest, gusül, teyemmüm.
+- **Dualar** — Namazda okunan dualar ve kısa sureler: Arapça, okunuş ve anlamıyla.
+- **Günün ayeti ve hadisi** — Her gün değişir.
+- **Kur'an-ı Kerim** — Arapça metin, okunuş, Diyanet meali (internetsiz); başka mealler ve sesli dinleme (5 hafız) internetten.
+- **Kıble pusulası** — Manyetik sapma düzeltmeli, kıbleye dönünce titreşim.
+- **Zikirmatik** — 10 zikir, 33×3 tesbihat, hedef seçimi.
+- **Ayarlar** — 7 renk teması, değiştirilebilir ana sayfa resmi (kendi fotoğrafın da olabilir), konum, uyarı sesleri, sürüm ve uygulama içi güncelleme.
+
+## Ekranlar
+
+<p>
+<img src="tanitim/ana-sayfa.png" width="200">
+<img src="tanitim/imsakiye.png" width="200">
+<img src="tanitim/kuran.png" width="200">
+<img src="tanitim/namaz.png" width="200">
+<img src="tanitim/elifba.png" width="200">
+</p>
+
+## Kurulum
+
+[Sürümler](https://github.com/yalcinuysal3455-arch/Dolphin-Ezan/releases) sayfasından son APK'yı indirip kurun. Sonraki güncellemeler uygulamanın içinden gelir.
+
+Veriler: namaz vakitleri Diyanet İşleri Başkanlığı (ezanvakti.emushaf.net üzerinden); Kur'an metni ve mealler Tanzil / alquran.cloud; ses kayıtları islamic.network.
