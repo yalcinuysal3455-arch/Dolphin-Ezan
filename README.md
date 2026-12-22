@@ -12,7 +12,7 @@ Modern, sade ve reklamsız bir namaz vakti ve İslami rehber uygulaması (Androi
 - **Namaz rehberi** — Resimli adım adım anlatım, beş vakit, Cuma, Bayram, Teravih ve diğer namazlar, abdest, gusül, teyemmüm.
 - **Dualar** — Namazda okunan dualar ve kısa sureler: Arapça, okunuş ve anlamıyla.
 - **Günün ayeti ve hadisi** — Her gün değişir.
-- **Kur'an-ı Kerim** — Arapça metin, okunuş, Diyanet meali (internetsiz); başka mealler ve sesli dinleme (5 hafız) internetten.
+- **Kur'an-ı Kerim** — Arapça metin, okunuş, Diyanet meali (internetsiz); başka mealler internetten. 5 hafızdan sesli dinleme: internetten ya da isteğe bağlı olarak telefona indirip internetsiz.
 - **Kıble pusulası** — Manyetik sapma düzeltmeli, kıbleye dönünce titreşim.
 - **Zikirmatik** — 10 zikir, 33×3 tesbihat, hedef seçimi.
 - **Ayarlar** — 7 renk teması, değiştirilebilir ana sayfa resmi (kendi fotoğrafın da olabilir), konum, uyarı sesleri, sürüm ve uygulama içi güncelleme.

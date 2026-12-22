@@ -1,7 +1,7 @@
 {
-  "surum": "1.0",
-  "kod": 100,
-  "apk": "https://github.com/yalcinuysal3455-arch/Dolphin-Ezan/releases/download/v1.0/Dolphin-Ezan-1.0.apk",
-  "sha256": "97503a197c66f633ec52346c60d31478191a6eb58b0e9023246589156b1518d7",
-  "notlar": "İlk sürüm: Diyanet namaz vakitleri ve uyarılar, Ramazan imsakiyesi, Elifba, namaz rehberi ve dualar, günün ayeti ve hadisi, Kur'an-ı Kerim (Arapça, okunuş, meal, sesli dinleme), kıble pusulası ve zikirmatik."
+  "surum": "1.1",
+  "kod": 110,
+  "apk": "https://github.com/yalcinuysal3455-arch/Dolphin-Ezan/releases/download/v1.1/Dolphin-Ezan-1.1.apk",
+  "sha256": "c060c6d62232f23052da30813b820a595f7372a7e041dba5c561588870fb6809",
+  "notlar": "Kur'an sesleri artık isteğe bağlı olarak telefona indirilebilir: hafızı seç, bir kez indir, sonra internetsiz dinle. İndirmeyenler internetten dinlemeye devam eder; ses telefonda yoksa çalmadan önce onay sorulur. Ayarlar > Kur'an-ı Kerim > İndirilen sesler bölümünden indirilenler yönetilebilir. Düzeltmeler: uyarı sesleri artık çalıyor (önizleme ve bildirim), Ayarlar ekranındaki seçimler (Ramazan uyarı süreleri, meal, hafız, yazı boyutları, okunuş/meal gösterme) anında görünüyor, Bildirim İzinleri satırları telefonun ayarlarını açıyor."
 }
