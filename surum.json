@@ -1,7 +1,7 @@
 {
-  "surum": "1.1",
-  "kod": 110,
-  "apk": "https://github.com/yalcinuysal3455-arch/Dolphin-Ezan/releases/download/v1.1/Dolphin-Ezan-1.1.apk",
-  "sha256": "c060c6d62232f23052da30813b820a595f7372a7e041dba5c561588870fb6809",
-  "notlar": "Kur'an sesleri artık isteğe bağlı olarak telefona indirilebilir: hafızı seç, bir kez indir, sonra internetsiz dinle. İndirmeyenler internetten dinlemeye devam eder; ses telefonda yoksa çalmadan önce onay sorulur. Ayarlar > Kur'an-ı Kerim > İndirilen sesler bölümünden indirilenler yönetilebilir. Düzeltmeler: uyarı sesleri artık çalıyor (önizleme ve bildirim), Ayarlar ekranındaki seçimler (Ramazan uyarı süreleri, meal, hafız, yazı boyutları, okunuş/meal gösterme) anında görünüyor, Bildirim İzinleri satırları telefonun ayarlarını açıyor."
+  "surum": "1.2",
+  "kod": 120,
+  "apk": "https://github.com/yalcinuysal3455-arch/Dolphin-Ezan/releases/download/v1.2/Dolphin-Ezan-1.2.apk",
+  "sha256": "9cc3c150f4d089e4a0aeadcec933fb1786f04c32bf64fefc816d520e407ca01d",
+  "notlar": "Yeni Rehber sekmesi: Peygamber Efendimizin hayatı, dört halife, imanın ve İslam'ın şartları, 32 farz, Esmâ-ül Hüsnâ, peygamberler, mübarek gün ve geceler ve daha fazlası. Kur'an ekranında ayet tefsiri (Muhtasar ve Sa'dî tefsirleri; Ayarlar'dan seçilir). Aramada şapkalı harfler (â, î, û) ve i/ı fark etmeden bulunur. Ayarlar çarkı bütün sekmelerde. Kıble pusulası artık Vakitler sayfasındaki kısayoldan açılır. Küçük ekranlarda taşma düzeltmesi."
 }
