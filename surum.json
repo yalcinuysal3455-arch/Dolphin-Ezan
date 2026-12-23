@@ -1,7 +1,7 @@
 {
-  "surum": "1.2",
-  "kod": 120,
-  "apk": "https://github.com/yalcinuysal3455-arch/Dolphin-Ezan/releases/download/v1.2/Dolphin-Ezan-1.2.apk",
-  "sha256": "9cc3c150f4d089e4a0aeadcec933fb1786f04c32bf64fefc816d520e407ca01d",
-  "notlar": "Yeni Rehber sekmesi: Peygamber Efendimizin hayatı, dört halife, imanın ve İslam'ın şartları, 32 farz, Esmâ-ül Hüsnâ, peygamberler, mübarek gün ve geceler ve daha fazlası. Kur'an ekranında ayet tefsiri (Muhtasar ve Sa'dî tefsirleri; Ayarlar'dan seçilir). Aramada şapkalı harfler (â, î, û) ve i/ı fark etmeden bulunur. Ayarlar çarkı bütün sekmelerde. Kıble pusulası artık Vakitler sayfasındaki kısayoldan açılır. Küçük ekranlarda taşma düzeltmesi."
+  "surum": "1.3",
+  "kod": 130,
+  "apk": "https://github.com/yalcinuysal3455-arch/Dolphin-Ezan/releases/download/v1.3/Dolphin-Ezan-1.3.apk",
+  "sha256": "23e0f7004d9af41f7204a2a62a520c9b3c29f3c5b3e3a03cbafc7cccd7c20521",
+  "notlar": "İlk kurulumda konum kendiliğinden bulunur; konum ve bildirim izni istenir. Rehber'e Dini Günler (geri sayım, açıklama, hatırlatma), Zekât ve Fitre hesaplama, paylaşılabilir Hazır Mesaj kartları ve Hac ve Umre Rehberi eklendi. Vakitler'e Günün Duası ve namaz takibi (\"Kıldım\" işareti; Ayarlar'da Namaz Takibi). İstanbul ve diğer büyükşehirlerde eksik merkez ilçeler eklendi. Hazır mesajlar her hafta yenilenir. Vakit bildirimleri artık 30 gün ileriye kurulur. Vakitler'deki kıble kısayolu düzeltildi."
 }
