@@ -4,6 +4,10 @@
 
 Modern, sade ve reklamsız bir namaz vakti ve İslami rehber uygulaması (Android).
 
+## 1.5 ile gelenler
+
+- **Alt kısım artık görünüyor** — Bazı telefonlarda Ayarlar ve diğer sayfaların en altı (sürüm ve güncelleme yazısı gibi) telefonun alt tuşlarının ya da hareket çubuğunun altında kalıyordu. Sayfalar artık bu alanın üstünde bitiyor.
+
 ## 1.4 ile gelenler
 
 - **Daha sade dini gün kartı** — Geri sayımın altındaki, hiç değişmeyen "Akşam ezanına kalan süre" yazısı kaldırıldı. Rehber'deki ve Dini Günler'deki büyük kartta geri sayımın hemen altında hatırlatma düğmesi var.
