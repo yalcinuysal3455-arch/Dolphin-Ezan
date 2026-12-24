@@ -4,6 +4,15 @@
 
 Modern, sade ve reklamsız bir namaz vakti ve İslami rehber uygulaması (Android).
 
+## 1.6 ile gelenler
+
+- **Cuma Hutbeleri** — Rehber'de, Diyanet'in yayımladığı haftanın hutbesi. Okunur (sütunlar telefona göre büyük, dokununca tam ekran yakınlaştırma) ya da sesli dinlenir. Yeni hutbe yayımlanana kadar geçen haftanınki görünür; önceki hutbeler de listede.
+- **Güneşle kıble** — Pusulası bozuk ya da yanlış gösteren telefonlar için: güneşin yerine göre "Güneşe dön, sonra sağa 35° dön" ve saat kadranıyla yön. Pusula kullanılmaz, internetsiz çalışır.
+- **Kıble saati** — Güneşin tam kıble yönünde olduğu saat her gün hesaplanır; istenirse o saatte bildirim gelir.
+- **Kalibrasyon rehberi** — Pusula doğruluğu düşükse ya da yakında mıknatıs varsa uyarı, 8 hareketi canlandırması ve adım adım çözüm.
+- **Daha çok günün sözü** — 119 ayet, 80 hadis ve 61 dua. Kopyala düğmesinin altındaki düğmeyle başka birine geçilebilir.
+- **Dualar sayfası** — Vakitler'deki Dualar düğmesi yalnız duaların olduğu sayfayı açar: Namazda Okunan Dualar, Namaz Duaları (Nâs, Felak, İhlâs, Kunut ve diğerleri), Tesbihat, Kur'an'dan ve hadislerden dualar. Bir duayı açınca önceki kendiliğinden kapanır.
+
 ## 1.5 ile gelenler
 
 - **Alt kısım artık görünüyor** — Bazı telefonlarda Ayarlar ve diğer sayfaların en altı (sürüm ve güncelleme yazısı gibi) telefonun alt tuşlarının ya da hareket çubuğunun altında kalıyordu. Sayfalar artık bu alanın üstünde bitiyor.

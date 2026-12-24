@@ -1,7 +1,7 @@
 {
-  "surum": "1.5",
-  "kod": 150,
-  "apk": "https://github.com/yalcinuysal3455-arch/Dolphin-Ezan/releases/download/v1.5/Dolphin-Ezan-1.5.apk",
-  "sha256": "baf9520494eb02d29520629c9480f9d3823e3f0cdd66dfefd89202197ae9395a",
-  "notlar": "Bazı telefonlarda Ayarlar ve diğer sayfaların en altı telefonun alt tuşlarının altında kalıyordu; düzeltildi. Dini gün kartındaki hiç değişmeyen \"Akşam ezanına kalan süre\" yazısı kaldırıldı."
+  "surum": "1.6",
+  "kod": 160,
+  "apk": "https://github.com/yalcinuysal3455-arch/Dolphin-Ezan/releases/download/v1.6/Dolphin-Ezan-1.6.apk",
+  "sha256": "2a4afc12d49cb8045fbc5c7c73d2e3d18521f5b8cc9218f215b824a7662aeedf",
+  "notlar": "Yeni: Rehber'de Cuma Hutbeleri; haftanın hutbesini oku (büyütülebilir) ya da dinle, yenisi çıkana kadar geçen haftanınki görünür. Kıble: pusulası bozuk telefonlar için Güneşle kıble bulma, günün kıble saati ve istenirse bildirimi, yeni kalibrasyon rehberi. Günün ayeti, hadisi ve duası çoğaldı (119 ayet, 80 hadis, 61 dua); kartlardaki düğmeyle başka birine geçilebilir. Dualar sayfası yenilendi: Namazda Okunan Dualar, Namaz Duaları (Fâtiha'dan sonra okunan sureler ve Kunut), Tesbihat ve Kur'an'dan-hadislerden dualar ayrı kartlarda. Büyük yazı boyutunda Ramazan kartının kesilmesi düzeltildi."
 }
