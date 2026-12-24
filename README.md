@@ -4,6 +4,10 @@
 
 Modern, sade ve reklamsız bir namaz vakti ve İslami rehber uygulaması (Android).
 
+## 1.4 ile gelenler
+
+- **Daha sade dini gün kartı** — Geri sayımın altındaki, hiç değişmeyen "Akşam ezanına kalan süre" yazısı kaldırıldı. Rehber'deki ve Dini Günler'deki büyük kartta geri sayımın hemen altında hatırlatma düğmesi var.
+
 ## 1.3 ile gelenler
 
 - **Dini günler** — Sıradaki kandil ya da bayrama gün, saat, dakika, saniye geri sayım; açıklama ve hatırlatma. Altında yıl yıl bütün dini günler, her birinin kısa anlamıyla.
