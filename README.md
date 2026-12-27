@@ -4,6 +4,12 @@
 
 Modern, sade ve reklamsız bir namaz vakti ve İslami rehber uygulaması (Android).
 
+## 1.7 ile gelenler
+
+- **Daha temiz ney sesi** — Ney uyarı sesinin arkasındaki hışırtı giderildi.
+- **Kristal çan kaldırıldı** — Bu sesi seçmiş olanlar otomatik olarak Ney'e geçer.
+- **Tek ses** — Art arda iki uyarı gelirse yalnızca biri sesli çalar; iki ses üst üste çalmaz.
+
 ## 1.6 ile gelenler
 
 - **Cuma Hutbeleri** — Rehber'de, Diyanet'in yayımladığı haftanın hutbesi. Okunur (sütunlar telefona göre büyük, dokununca tam ekran yakınlaştırma) ya da sesli dinlenir. Yeni hutbe yayımlanana kadar geçen haftanınki görünür; önceki hutbeler de listede.
